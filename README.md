@@ -284,12 +284,3 @@ Add screenshots of your application below.
 - Advanced hall availability calendar.
 - Cloud database integration.
 
-## 👩‍💻 Author
-
-**Supriya Prakash Kumboji**
-
-Computer Science and Engineering Student
-
-## 📄 License
-
-This project was developed for academic and learning purposes.
