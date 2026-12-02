@@ -129,20 +129,13 @@ An internet connection is required for the first Maven build to download depende
 
 ### Run the Project Using Spring Tools Suite
 
-1. Download or clone this repository.
-2. Extract the project ZIP file.
-3. Open Spring Tools Suite.
-4. Select **File → Import → Maven → Existing Maven Projects**.
-5. Browse to the extracted `MarriageHallBooking` project folder.
-6. Select the `pom.xml` file.
-7. Click **Finish**.
-8. Right-click the project and select **Maven → Update Project**.
-9. Open the main application class:
+1. Right-click the project and select **Maven → Update Project**.
+2. Open the main application class:
 
    `MarriageHallBookingApplication.java`
 
-10. Right-click the file and select **Run As → Spring Boot App**.
-11. Wait until the application starts successfully on port `8080`.
+3. Right-click the file and select **Run As → Spring Boot App**.
+4. Wait until the application starts successfully on port `8080`.
 
 Open the application in your browser:
 
